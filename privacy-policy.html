@@ -104,6 +104,12 @@
         You can control or disable notification permissions at any time in your device settings.
     </p>
 
+    <h3>1.5 Automatic Time Bank recovery</h3>
+    <p>For eligible signed-in accounts, LockFit automatically synchronizes application-specific wallet accounting records so you can restore your Time Bank after reinstalling LockFit or replacing your device. These records are linked to your LockFit account. They include screen-time minutes earned, spent, reserved or corrected, the order and status of those transactions, and opaque references used to identify a transaction or link a reversal. We also process account and app authentication and recovery records needed to protect access, avoid duplicate transactions and complete restoration.</p>
+    <p>Some screen-time minutes are calculated on your device from Apple Health activity. The recovery records contain the resulting minute amounts. Raw Apple Health records, Steps counts, calories burned, distance, workout details, HealthKit identifiers and sources, exact Health activity timestamps, replay evidence, detailed activity history and source-specific fractional carry stay on your device.</p>
+    <p>We use Google Firebase and Google Cloud to authenticate accounts and store or process wallet records for recovery, integrity and troubleshooting of the recovery service. We use these wallet records for app functionality. We do not use them for advertising, ad measurement, tracking or analytics.</p>
+    <p>You can earn and spend minutes offline. LockFit synchronizes eligible wallet changes when connectivity returns. If you delete your LockFit account, we delete the remote recovery records. We retain an account-linked deletion marker to prevent stale credentials from restoring deleted records.</p>
+
     <h2>2. How We Use Your Information</h2>
     <p>We use the information we collect to:</p>
     <ul>
@@ -134,7 +140,7 @@
         We use third-party services to help us operate and improve LockFit. These services may process data such as device information, usage events, anonymous identifiers, and subscription status, in accordance with their own privacy policies.
     </p>
     <ul>
-        <li><strong>Firebase (by Google):</strong> Used for analytics, crash reporting, and cloud services (such as databases, storage, or authentication if used in the app). Firebase helps us understand how the app is used, diagnose issues, and improve performance.</li>
+        <li><strong>Firebase (by Google):</strong> Used for analytics, crash reporting, and cloud services (such as databases, storage, or authentication if used in the app). Firebase helps us understand how the app is used, diagnose issues, and improve performance. Firebase and Google Cloud also support Time Bank account recovery as described above.</li>
         <li><strong>RevenueCat:</strong> Used to manage in-app purchases and subscriptions, validate receipts, and determine access to premium features.</li>
         <li><strong>QuickPose:</strong> Used for AI-powered pose detection and exercise tracking via the camera. QuickPose may process pose-related or motion-related data needed to provide this functionality.</li>
         <li><strong>Featurebase:</strong> Used as a feedback and feature request tool to collect optional user feedback, bug reports, and suggestions for improvements.</li>
